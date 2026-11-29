@@ -1,0 +1,1 @@
+{"expo":{"name":"Cookly","slug":"cookly","version":"1.0.0","scheme":"cookly","orientation":"default","userInterfaceStyle":"automatic","plugins":["expo-router"],"android":{"package":"com.cookly.student"},"ios":{"bundleIdentifier":"com.cookly.student"},"web":{"bundler":"metro"}}}
