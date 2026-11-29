@@ -1,0 +1,4 @@
+import {Tabs} from 'expo-router';
+import {useApp} from '../../context/AppContext';
+import {Icon,type IconName} from '../../components/ui';
+export default function TabsLayout(){const {colors}=useApp();const tab=(title:string,icon:IconName)=>({title,tabBarIcon:({color,size}:{color:string;size:number})=><Icon name={icon} color={color} size={size}/>});return <Tabs screenOptions={{headerShown:false,tabBarActiveTintColor:colors.primary,tabBarInactiveTintColor:colors.muted,tabBarStyle:{backgroundColor:colors.surface,borderTopColor:colors.border},tabBarLabelStyle:{fontSize:11,fontWeight:'600'}}}><Tabs.Screen name="home" options={tab('Головна','home-outline')}/><Tabs.Screen name="search" options={tab('Пошук','search-outline')}/><Tabs.Screen name="favorites" options={tab('Обране','heart-outline')}/><Tabs.Screen name="shopping" options={tab('Покупки','basket-outline')}/></Tabs>;}
